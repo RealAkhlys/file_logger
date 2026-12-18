@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "sessionsDir": "%LOCALAPPDATA%\\InstallTrace\\sessions",
+  "watchPaths": [
+    "%ProgramFiles%",
+    "%ProgramFiles(x86)%",
+    "%ProgramData%",
+    "%APPDATA%",
+    "%LOCALAPPDATA%"
+  ],
+  "excludePathFragments": [
+    "\\Temp\\",
+    "\\Tmp\\",
+    "\\Cache\\",
+    "\\Code Cache\\",
+    "\\GPUCache\\",
+    "\\ShaderCache\\",
+    "\\DawnCache\\",
+    "\\INetCache\\",
+    "\\CrashDumps\\",
+    "\\InstallTrace\\sessions\\",
+    "\\.git\\",
+    "\\node_modules\\",
+    "\\Microsoft\\Windows\\Recent\\",
+    "\\Microsoft\\Windows\\Explorer\\"
+  ],
+  "excludeExtensions": [
+    ".tmp",
+    ".temp",
+    ".log",
+    ".etl",
+    ".ldb",
+    ".lock",
+    ".obj",
+    ".pdb"
+  ],
+  "excludeProcesses": [
+    "SearchIndexer",
+    "MsMpEng",
+    "svchost",
+    "spoolsv",
+    "WmiPrvSE",
+    "TiWorker",
+    "TrustedInstaller",
+    "csrss",
+    "smss",
+    "wuauclt",
+    "CompatTelRunner",
+    "WMIADAP",
+    "taskhostw",
+    "RuntimeBroker",
+    "backgroundTaskHost"
+  ],
+  "registryWatchKeys": [
+    "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+    "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+    "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+    "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+    "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+    "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+    "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+    "HKLM:\\SOFTWARE",
+    "HKLM:\\SOFTWARE\\WOW6432Node",
+    "HKCU:\\Software"
+  ],
+  "defaultBackend": "Auto",
+  "useRecycleBinByDefault": true,
+  "exportRegistryBackupBeforeClean": true
+}

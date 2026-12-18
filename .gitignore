@@ -1,0 +1,7 @@
+# User-local configs and logs
+sessions/
+logs/
+*.log
+*.reg
+*.tmp
+config/user-config.json

@@ -1,0 +1,32 @@
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="InstallTraceInclude" groupRelation="or">
+      <FileCreate onmatch="include">
+        <TargetFilename condition="begin with">C:\Program Files</TargetFilename>
+        <TargetFilename condition="begin with">C:\Program Files (x86)</TargetFilename>
+        <TargetFilename condition="begin with">C:\ProgramData</TargetFilename>
+        <TargetFilename condition="begin with">C:\Users</TargetFilename>
+        <TargetFilename condition="begin with">C:\Windows\System32\drivers</TargetFilename>
+      </FileCreate>
+    </RuleGroup>
+
+    <RuleGroup name="InstallTraceExclude" groupRelation="or">
+      <FileCreate onmatch="exclude">
+        <TargetFilename condition="contains">\AppData\Local\Temp</TargetFilename>
+        <TargetFilename condition="contains">\InstallTrace\sessions</TargetFilename>
+        <TargetFilename condition="contains">Cache</TargetFilename>
+        <TargetFilename condition="end with">.tmp</TargetFilename>
+        <TargetFilename condition="end with">.etl</TargetFilename>
+        <TargetFilename condition="end with">.obj</TargetFilename>
+        <TargetFilename condition="end with">.pdb</TargetFilename>
+        <TargetFilename condition="end with">.ldb</TargetFilename>
+      </FileCreate>
+    </RuleGroup>
+
+    <RuleGroup name="ProcessCreateFilter" groupRelation="or">
+      <ProcessCreate onmatch="exclude">
+        <Image condition="end with">svchost.exe</Image>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>
